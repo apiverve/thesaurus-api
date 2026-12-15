@@ -33,13 +33,34 @@ namespace APIVerve.API.Thesaurus
     public partial class Data
     {
         [JsonProperty("word")]
-        public string Word { get; set; }
+        public Word? Word { get; set; }
 
         [JsonProperty("similarCount")]
         public long? SimilarCount { get; set; }
 
         [JsonProperty("similarWords")]
         public string[] SimilarWords { get; set; }
+
+        [JsonProperty("lemma")]
+        public object Lemma { get; set; }
+
+        [JsonProperty("senses")]
+        public Sense[] Senses { get; set; }
+    }
+
+    public partial class Sense
+    {
+        [JsonProperty("word")]
+        public Word? Word { get; set; }
+
+        [JsonProperty("partOfSpeech")]
+        public PartOfSpeech? PartOfSpeech { get; set; }
+
+        [JsonProperty("definition")]
+        public string Definition { get; set; }
+
+        [JsonProperty("synonyms")]
+        public string[] Synonyms { get; set; }
     }
 
     public partial class Premium
@@ -53,4 +74,8 @@ namespace APIVerve.API.Thesaurus
         [JsonProperty("locked_fields")]
         public string[] LockedFields { get; set; }
     }
+
+    public enum PartOfSpeech { Adjective, Adverb };
+
+    public enum Word { Big };
 }
