@@ -264,6 +264,126 @@ A real response from the Thesaurus API:
       "banging",
       "thumping",
       "whopping"
+    ],
+    "lemma": null,
+    "senses": [
+      {
+        "word": "big",
+        "partOfSpeech": "adjective",
+        "definition": "above average in size or number or quantity or magnitude or extent",
+        "synonyms": [
+          "large"
+        ]
+      },
+      {
+        "word": "big",
+        "partOfSpeech": "adjective",
+        "definition": "serious or severe",
+        "synonyms": [
+          "bad"
+        ]
+      },
+      {
+        "word": "big",
+        "partOfSpeech": "adjective",
+        "definition": "conspicuous in position or importance",
+        "synonyms": [
+          "large",
+          "prominent"
+        ]
+      },
+      {
+        "word": "big",
+        "partOfSpeech": "adjective",
+        "definition": "prodigious",
+        "synonyms": [
+          "heavy"
+        ]
+      },
+      {
+        "word": "big",
+        "partOfSpeech": "adjective",
+        "definition": "exhibiting self-importance",
+        "synonyms": [
+          "boastful",
+          "braggart",
+          "bragging",
+          "braggy",
+          "cock-a-hoop",
+          "crowing",
+          "self-aggrandizing",
+          "self-aggrandising"
+        ]
+      },
+      {
+        "word": "big",
+        "partOfSpeech": "adjective",
+        "definition": "feeling self-importance",
+        "synonyms": [
+          "swelled",
+          "vainglorious"
+        ]
+      },
+      {
+        "word": "big",
+        "partOfSpeech": "adjective",
+        "definition": "(of animals) fully developed",
+        "synonyms": [
+          "adult",
+          "full-grown",
+          "fully grown",
+          "grown",
+          "grownup"
+        ]
+      },
+      {
+        "word": "big",
+        "partOfSpeech": "adjective",
+        "definition": "generous and understanding and tolerant",
+        "synonyms": [
+          "large",
+          "magnanimous"
+        ]
+      },
+      {
+        "word": "big",
+        "partOfSpeech": "adjective",
+        "definition": "given or giving freely",
+        "synonyms": [
+          "bighearted",
+          "bounteous",
+          "bountiful",
+          "freehanded",
+          "handsome",
+          "giving",
+          "liberal",
+          "openhanded"
+        ]
+      },
+      {
+        "word": "big",
+        "partOfSpeech": "adjective",
+        "definition": "in an advanced stage of pregnancy",
+        "synonyms": [
+          "enceinte",
+          "expectant",
+          "gravid",
+          "great",
+          "large",
+          "heavy",
+          "with child"
+        ]
+      },
+      {
+        "word": "big",
+        "partOfSpeech": "adverb",
+        "definition": "in a boastful manner",
+        "synonyms": [
+          "boastfully",
+          "vauntingly",
+          "large"
+        ]
+      }
     ]
   }
 }
