@@ -25,9 +25,27 @@ declare module '@apiverve/thesaurus' {
 
 
   interface ThesaurusData {
-      word:         null | string;
+      word:         Word | null;
       similarCount: number | null;
       similarWords: (null | string)[];
+      lemma:        null;
+      senses:       Sense[];
+  }
+  
+  interface Sense {
+      word:         Word | null;
+      partOfSpeech: PartOfSpeech | null;
+      definition:   null | string;
+      synonyms:     (null | string)[];
+  }
+  
+  enum PartOfSpeech {
+      Adjective = "adjective",
+      Adverb = "adverb",
+  }
+  
+  enum Word {
+      Big = "big",
   }
 
   export default class thesaurusWrapper {
