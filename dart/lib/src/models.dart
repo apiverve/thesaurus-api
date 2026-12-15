@@ -59,17 +59,44 @@ class ThesaurusData {
   String? word;
   num? similarCount;
   List<String>? similarWords;
+  dynamic lemma;
+  List<ThesaurusDataSensesItem>? senses;
 
   ThesaurusData({
     this.word,
     this.similarCount,
     this.similarWords,
+    this.lemma,
+    this.senses,
   });
 
   factory ThesaurusData.fromJson(Map<String, dynamic> json) => ThesaurusData(
       word: json['word'],
       similarCount: json['similarCount'],
       similarWords: (json['similarWords'] as List?)?.cast<String>(),
+      lemma: json['lemma'],
+      senses: (json['senses'] as List?)?.map((e) => ThesaurusDataSensesItem.fromJson(e)).toList(),
+    );
+}
+
+class ThesaurusDataSensesItem {
+  String? word;
+  String? partOfSpeech;
+  String? definition;
+  List<String>? synonyms;
+
+  ThesaurusDataSensesItem({
+    this.word,
+    this.partOfSpeech,
+    this.definition,
+    this.synonyms,
+  });
+
+  factory ThesaurusDataSensesItem.fromJson(Map<String, dynamic> json) => ThesaurusDataSensesItem(
+      word: json['word'],
+      partOfSpeech: json['partOfSpeech'],
+      definition: json['definition'],
+      synonyms: (json['synonyms'] as List?)?.cast<String>(),
     );
 }
 

@@ -1,6 +1,6 @@
 name: apiverve_thesaurus
 description: "Thesaurus finds synonyms and alternative terms for any word. Supply a single target word to receive an array of matching synonyms."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/thesaurus?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/thesaurus-api/tree/main/dart
 
